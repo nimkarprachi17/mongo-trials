@@ -1,21 +1,131 @@
-.body{
-    margin-left: 20px;
+* {
+    box-sizing: border-box;
 }
-.chat{
-    background-color: aliceblue;
-    border-radius: 16px;
-    padding: 5px;
+
+body {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #f5f6f3;
+    color: #25312b;
+    font-family: Arial, Helvetica, sans-serif;
 }
-.msg{
-    background-color: pink;
+
+h3 {
+    margin-bottom: 20px;
+    font-size: 26px;
 }
-.button {
+
+.chat {
+    margin-bottom: 14px;
+    padding: 16px;
+    border: 1px solid #dce2dc;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.chat > p {
+    margin: 0 0 12px;
+    color: #58635c;
+}
+
+.chat i {
+    color: #25312b;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.msg {
+    margin: 12px 0;
+    padding: 12px;
+    border-radius: 6px;
+    background: #e8f0e9;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.msg > p {
+    margin: 0 0 12px;
+}
+
+.msg form {
+    display: inline-block;
+    margin-right: 6px;
+}
+
+.msg br {
+    display: none;
+}
+
+button {
+    border: 1px solid #315e4b;
+    border-radius: 5px;
+    padding: 8px 12px;
+    background: #315e4b;
     color: white;
-    border: none;
+    font: inherit;
     cursor: pointer;
-    font-weight: bold;
-    font-size: 18px;
-    margin-right: 10px;
-    padding: 12px 18px;
-    border-radius: 4px;
+}
+
+button:hover {
+    background: #254b3a;
+}
+
+.msg button {
+    border-color: #cdd8cf;
+    background: white;
+    color: #34463a;
+    font-size: 14px;
+}
+
+.msg button:hover {
+    background: #f3f6f3;
+}
+
+.chat hr {
+    border: 0;
+    border-top: 1px solid #e5e9e5;
+}
+
+.chat > p:nth-last-of-type(-n+2) {
+    display: inline-block;
+    margin: 8px 12px 0 0;
+    font-size: 13px;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 12px 0;
+    border: 1px solid #cfd7d0;
+    border-radius: 5px;
+    padding: 10px 11px;
+    background: #fff;
+    color: #25312b;
+    font: inherit;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+button:focus-visible {
+    outline: 2px solid #83a98e;
+    outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+    body {
+        margin-top: 24px;
+        padding: 0 14px;
+    }
+
+    .chat {
+        padding: 13px;
+    }
 }
